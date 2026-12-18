@@ -1,0 +1,1 @@
+export const datosPortada={universidad:'Universidad Nacional de Piura',facultad:'Facultad de Ingeniería Industrial',escuela:'Escuela Profesional de Ingeniería Informática',curso:'Análisis de Algoritmos',codigo:'SI3337',semestre:'2026-2',estudiante:'Rivera Morocho Lucero Arely',docente:'Walter Richard Paiva Ayala'};
